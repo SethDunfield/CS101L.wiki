@@ -1,7 +1,7 @@
 # Assignment 9 - Dictionaries
 ## Kansas City Police Crime Data
 ### This week you’ll read in a data file containing crime information for 2019. You will need to create the functions given below with the function signature given.  Function signature means the definition of the name of the function as well as any parameters and return values. There will again be a unit test file to assist you. Each one will also show an example in the shell. Once you write a function you can just hit F5 and then call the function from the shell to test it with different values. 
-You can open the csv files in excel to view them as rows and columns, but make sure you don’t save any changes. You can also open the file in a text editor to see how it is actually stored character by character.
+### You can open the csv files in excel to view them as rows and columns, but make sure you don’t save any changes. You can also open the file in a text editor to see how it is actually stored character by character.
 ## month_from_number
 ### The month_from_number function takes an integer as a parameter and returns a string.  The parameter is expected to be 1 to 12 and returns the string result for the month.  The list of months is January, February, March, April, May, June, July, August, September, October, November, December.
 
